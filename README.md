@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Shahd Moatasem.<br>I specialize in AI and Data Science with a focus on Machine Learning.<br>I enjoy analyzing data, building predictive models, and solving real-world problems.<br>Always learning new tools and techniques to improve my skills.
+Hi, I'm Shahd Elmasry.<br>I specialize in AI and Data Science with a focus on Machine Learning.<br>I enjoy analyzing data, building predictive models, and solving real-world problems.<br>Always learning new tools and techniques to improve my skills.
 
 
 ## 🌐 Socials:
