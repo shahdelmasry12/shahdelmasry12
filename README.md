@@ -18,7 +18,7 @@
   </a>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines exploring+AI+%26+Machine+Learning;Building+data-driven+solutions;Learning%2C+experimenting%2C+and+creating" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines=Exploring+AI+%26+Machine+Learning;Building+data-driven+solutions;Learning%2C+experimenting%2C+and+creating" alt="Typing SVG"/>
 
 </div>
 
