@@ -71,7 +71,7 @@ A selection of projects where I explore AI, machine learning, and data-driven ap
 
 | Project | What it does |
 |:--|:--|
-| 🔎 **[AI/ML Research Assistant — RAG](https://github.com/shahdelmasry12/rag-assistant-app)** | A research assistant that retrieves relevant information from AI/ML papers and generates grounded answers with sources. |
+| 🔎 **[AI/ML Research Assistant — RAG](https://github.com/shahdelmasry12/rag-assistant-app)** | A Retrieval-Augmented Generation (RAG) application that searches **22 foundational AI/ML research papers** and generates context-grounded answers with source references. Built with **Python, FastAPI, Streamlit, ChromaDB, Sentence Transformers, and Ollama (Llama 3.2)**. Its evaluation set achieved **12/12 successful test cases**, covering both in-scope and out-of-scope questions. <img src="https://img.shields.io/badge/Training-ITI%20Level%202-6C63FF?style=flat-square" alt="ITI Level 2 project"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/> <img src="https://img.shields.io/badge/ChromaDB-6B4EFF?style=flat-square" alt="ChromaDB"/> |
 | 🤖 **[AI/ML Research Assistant & Chatbot](https://github.com/shahdelmasry12/AI-ML-Research-Assistant-Chatbot)** | Experiments with RAG, LangChain, embeddings, and LLM-based applications. |
 | 🩺 **[Diabetes Prediction](https://github.com/shahdelmasry12/University-Machine-Learning-Project)** | A machine-learning classification project involving data preprocessing and feature engineering. |
 | 📊 **[Data Science Projects](https://github.com/shahdelmasry12/AI-and-Data-Science-projects)** | Hands-on projects covering student performance, used-car prices, and e-commerce data. |
@@ -87,6 +87,26 @@ I also share my coursework, training labs, and coding practice:
 - [Python Practice & Problem Solving](https://github.com/shahdelmasry12/PYTHON)
 - [Data Analytics with R](https://github.com/shahdelmasry12/Data-analytics)
 - [AI Tasks](https://github.com/shahdelmasry12/AI-Tasks)
+
+## 📊 GitHub Overview
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=shahdelmasry12&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&hide_border=true" height="165" alt="GitHub stats and rank"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=shahdelmasry12&theme=dracula&hide_border=true" height="165" alt="GitHub contribution streak"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahdelmasry12&layout=compact&langs_count=8&theme=dracula&hide_border=true" height="165" alt="Most used programming languages"/>
+
+</div>
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=shahdelmasry12&theme=dracula&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub profile trophies"/>
+
+</div>
 
 ## 🤝 Let's Connect
 
